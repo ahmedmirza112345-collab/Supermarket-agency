@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHELF™ — A Creative Agency | Aisle 01</title>
+  <meta name="description" content="SHELF™ is a full-service creative agency. Browse our services like supermarket products — pick what you need, add to cart, and let's build something great." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- RECEIPT HEADER -->
+  <header class="receipt-header" id="top">
+    <div class="receipt-tape tape-top"></div>
+    <div class="header-inner">
+      <div class="store-info">
+        <div class="receipt-logo"><img src="Group 9.png" alt="SHELF™ Logo" class="main-logo-img" /></div>
+        <div class="receipt-tagline">A CREATIVE AGENCY EST. MMXXIV</div>
+        <div class="receipt-divider">* * * * * * * * * * * * * * * * * * * * * *</div>
+        <div class="store-meta">
+          <span>AISLE 01 — DIGITAL GOODS</span>
+          <span>CASHIER: YOU</span>
+        </div>
+        <div class="store-meta">
+          <span>DATE: <span id="receipt-date"></span></span>
+          <span>REG #: 7734-A</span>
+        </div>
+        <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+      </div>
+      <nav class="receipt-nav">
+        <a href="#products" class="nav-item">BROWSE AISLES</a>
+        <a href="#about" class="nav-item">STORE INFO</a>
+        <a href="#cart" class="nav-item">VIEW CART (<span id="nav-cart-count">0</span>)</a>
+        <a href="#contact" class="nav-item">CUSTOMER SERVICE</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section" id="hero">
+    <div class="hero-bg-text">FRESH</div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ NEW ARRIVALS IN AISLE 7 ✦</div>
+      <h1 class="hero-title">Premium<br/><em>Creative</em><br/>Products</h1>
+      <p class="hero-sub">Hand-picked services for brands that mean business.<br/>No preservatives. No fillers. 100% original.</p>
+      <div class="hero-cta-row">
+        <a href="#products" class="btn-primary" id="btn-shop-now">SHOP NOW →</a>
+        <div class="hero-freshness">
+          <span class="freshness-dot"></span>
+          MADE FRESH DAILY
+        </div>
+      </div>
+    </div>
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-shelf-label">
+      <span>PICK UP IN: 2–4 WEEKS</span>
+      <span>|</span>
+      <span>SATISFACTION GUARANTEED OR REFUND</span>
+    </div>
+  </section>
+
+  <!-- NUTRITIONAL STRIP -->
+  <div class="nutrition-strip">
+    <div class="nutrition-ticker">
+      <span>★ 100% ORIGINAL IDEAS &nbsp;&nbsp;|&nbsp;&nbsp; NO STOCK PHOTOS WERE HARMED &nbsp;&nbsp;|&nbsp;&nbsp; GLUTEN-FREE DESIGN &nbsp;&nbsp;|&nbsp;&nbsp; CAFFEINE-POWERED TEAM &nbsp;&nbsp;|&nbsp;&nbsp; AWARD WINNING SINCE 2024 &nbsp;&nbsp;|&nbsp;&nbsp; 48-HR TURNAROUND ON BRIEFS &nbsp;&nbsp;|&nbsp;&nbsp; ✦ CHECK AISLE 4 FOR DISCOUNTS &nbsp;&nbsp;|&nbsp;&nbsp;</span>
+      <span aria-hidden="true">★ 100% ORIGINAL IDEAS &nbsp;&nbsp;|&nbsp;&nbsp; NO STOCK PHOTOS WERE HARMED &nbsp;&nbsp;|&nbsp;&nbsp; GLUTEN-FREE DESIGN &nbsp;&nbsp;|&nbsp;&nbsp; CAFFEINE-POWERED TEAM &nbsp;&nbsp;|&nbsp;&nbsp; AWARD WINNING SINCE 2024 &nbsp;&nbsp;|&nbsp;&nbsp; 48-HR TURNAROUND ON BRIEFS &nbsp;&nbsp;|&nbsp;&nbsp; ✦ CHECK AISLE 4 FOR DISCOUNTS &nbsp;&nbsp;|&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <div class="receipt-divider">= = = = = = = = = = = = = = = = = = = = = =</div>
+      <h2 class="section-title">STORE AISLES</h2>
+      <p class="section-sub">Inspect packages on shelves. Click a product to expand details.</p>
+      <div class="receipt-divider">= = = = = = = = = = = = = = = = = = = = = =</div>
+    </div>
+
+    <!-- AISLE 01 -->
+    <div class="aisle-container" id="aisle-01">
+      <div class="aisle-title-row">
+        <span class="aisle-badge">AISLE 01</span>
+        <span class="aisle-name">CREATIVE DEPT & IDENTITY</span>
+      </div>
+      <div class="shelf-system">
+        <div class="shelf-top-wire"></div>
+        <div class="shelf-metal-edge">
+          <div class="shelf-price-strips">SHELF™ FRESH IDEAS • SHELF™ FRESH IDEAS • SHELF™</div>
+        </div>
+        <div class="products-shelf-flow" id="shelf-01">
+          <!-- JS will render products here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- AISLE 02 -->
+    <div class="aisle-container" id="aisle-02">
+      <div class="aisle-title-row">
+        <span class="aisle-badge">AISLE 02</span>
+        <span class="aisle-name">DIGITAL LAB & VIDEO PRODUCTION</span>
+      </div>
+      <div class="shelf-system">
+        <div class="shelf-top-wire"></div>
+        <div class="shelf-metal-edge">
+          <div class="shelf-price-strips">100% ORIGINAL • HIGH VOLTAGE DEV • NO PRESERVATIVES</div>
+        </div>
+        <div class="products-shelf-flow" id="shelf-02">
+          <!-- JS will render products here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- AISLE 03 -->
+    <div class="aisle-container" id="aisle-03">
+      <div class="aisle-title-row">
+        <span class="aisle-badge">AISLE 03</span>
+        <span class="aisle-name">STRATEGY PACKS & GROWTH</span>
+      </div>
+      <div class="shelf-system">
+        <div class="shelf-top-wire"></div>
+        <div class="shelf-metal-edge">
+          <div class="shelf-price-strips">HIGH NUTRITION VALUE • MARKETING FUEL • DATA ANALYTICS</div>
+        </div>
+        <div class="products-shelf-flow" id="shelf-03">
+          <!-- JS will render products here -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / STORE INFO -->
+  <section class="about-section" id="about">
+    <div class="about-inner">
+      <div class="about-label">STORE INFORMATION</div>
+      <div class="receipt-divider">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
+      <div class="about-grid">
+        <div class="about-col">
+          <h2 class="about-title">We pack<br/>creativity<br/>for shipment.</h2>
+          <p class="about-text">SHELF™ is a boutique creative agency that treats every service like a premium product — carefully sourced, beautifully packaged, and designed to perform on any shelf.</p>
+          <p class="about-text">Founded by a small team of obsessive designers and strategists, we've helped over 80 brands find their place in the market.</p>
+        </div>
+        <div class="about-col">
+          <div class="nutrition-table">
+            <div class="nutrition-title">NUTRITIONAL FACTS</div>
+            <div class="nutrition-subtitle">Per project serving</div>
+            <div class="nutrition-divider thick"></div>
+            <div class="nutrition-row big">
+              <span>Creativity</span><span>∞ g</span>
+            </div>
+            <div class="nutrition-divider"></div>
+            <div class="nutrition-row">
+              <span>Strategy</span><span>98%</span>
+            </div>
+            <div class="nutrition-row indent">
+              <span>Market Research</span><span>24 hrs</span>
+            </div>
+            <div class="nutrition-row indent">
+              <span>Competitive Analysis</span><span>12 hrs</span>
+            </div>
+            <div class="nutrition-divider"></div>
+            <div class="nutrition-row">
+              <span>Design Quality</span><span>A+++</span>
+            </div>
+            <div class="nutrition-row indent">
+              <span>Typography</span><span>Impeccable</span>
+            </div>
+            <div class="nutrition-row indent">
+              <span>Color Palette</span><span>Curated</span>
+            </div>
+            <div class="nutrition-divider"></div>
+            <div class="nutrition-row">
+              <span>Artificial Delays</span><span>0 g</span>
+            </div>
+            <div class="nutrition-row">
+              <span>Filler Content</span><span>0 g</span>
+            </div>
+            <div class="nutrition-divider thick"></div>
+            <div class="nutrition-footnote">* Percent daily values based on a 2,000 calorie creative diet. Your values may be higher or lower depending on project scope.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOPPING CART -->
+  <section class="cart-section" id="cart">
+    <div class="cart-inner">
+      <div class="receipt-divider">* * * * * * * * * * * * * * * * * * * * * *</div>
+      <div class="cart-header">
+        <div class="cart-title">🛒 YOUR CART</div>
+        <div class="cart-subtitle">TRANSACTION IN PROGRESS</div>
+      </div>
+      <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+
+      <div class="cart-items" id="cart-items">
+        <div class="cart-empty" id="cart-empty">
+          <div class="cart-empty-icon">░░░░░░░░░░</div>
+          <p>YOUR CART IS EMPTY</p>
+          <p class="cart-empty-sub">Browse services above and add to cart</p>
+        </div>
+      </div>
+
+      <div class="cart-totals" id="cart-totals" style="display:none">
+        <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+        <div class="total-row">
+          <span>SUBTOTAL</span><span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="total-row">
+          <span>TAX (8.5%)</span><span id="cart-tax">$0.00</span>
+        </div>
+        <div class="total-row discount-row" id="discount-row" style="display:none">
+          <span>LOYALTY DISCOUNT</span><span id="cart-discount" class="discount-val">-$0.00</span>
+        </div>
+        <div class="receipt-divider thick-div">= = = = = = = = = = = = = = = = = = = = = =</div>
+        <div class="total-row grand-total">
+          <span>TOTAL</span><span id="cart-total">$0.00</span>
+        </div>
+        <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+        <div class="cart-barcode-wrap">
+          <canvas id="cart-barcode" width="320" height="80"></canvas>
+          <div class="barcode-num" id="barcode-num">0000-0000-0000-0000</div>
+        </div>
+        <div id="completed-receipt-wrap" style="display:none; padding: 12px 0;">
+          <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+          <div style="font-family: var(--sans); font-size: 16px; font-weight: bold; text-align: center; color: var(--accent-green); margin: 8px 0;">✓ ORDER PROPOSAL FINALIZED</div>
+          <div style="font-size: 11px; line-height: 1.6; text-align: left; margin: 12px 0;">
+            <strong>CUSTOMER NAME:</strong> <span id="comp-rec-name">JOHN DOE</span><br/>
+            <strong>CONTACT EMAIL:</strong> <span id="comp-rec-email">JOHN@DOE.COM</span><br/>
+            <strong>DELIVERY METHOD:</strong> RAPID DISPATCH AIR / DIGITAL SHIPPED<br/>
+            <strong>EST. SHIP DATE:</strong> <span id="comp-rec-date">MM/DD/YYYY</span><br/>
+            <strong>STATUS:</strong> PROPOSAL COMPILED & SENT TO CUSTOMER SERVICE
+          </div>
+          <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+          <div style="margin: 20px 0; text-align: center;">
+            <div style="font-family: var(--mono); font-size: 14px; font-style: italic; border-bottom: 1px solid var(--ink-faint); display: inline-block; padding: 0 40px;" id="comp-rec-sig">John Doe</div>
+            <div style="font-size: 8px; letter-spacing: 2px; color: var(--ink-faint); margin-top: 4px;">CUSTOMER SIGNATURE (DIGITAL)</div>
+          </div>
+        </div>
+        <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+        <div class="cart-actions">
+          <button class="btn-checkout" id="btn-checkout">PROCEED TO CHECKOUT →</button>
+          <button class="btn-clear" id="btn-clear-cart">CLEAR CART</button>
+        </div>
+        <div class="cart-footer-msg">
+          THANK YOU FOR SHOPPING AT SHELF™<br/>
+          RECEIPT WILL BE EMAILED TO YOUR INBOX<br/>
+          <br/>
+          ✦ LOYALTY POINTS EARNED: <span id="points-earned">0</span> PTS ✦
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <div class="receipt-divider">= = = = = = = = = = = = = = = = = = = = = =</div>
+      <div class="contact-title">CUSTOMER SERVICE DESK</div>
+      <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-label">EMAIL</div>
+          <div class="contact-val">hello@shelf.agency</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">PHONE</div>
+          <div class="contact-val">+1 (800) SHELF-01</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">HOURS</div>
+          <div class="contact-val">MON–FRI 9AM–6PM EST</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">INSTAGRAM</div>
+          <div class="contact-val">@shelf.agency</div>
+        </div>
+      </div>
+      <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row">
+          <label class="form-label">YOUR NAME:</label>
+          <input type="text" class="form-input" id="f-name" placeholder="JOHN DOE" />
+        </div>
+        <div class="form-row">
+          <label class="form-label">EMAIL:</label>
+          <input type="email" class="form-input" id="f-email" placeholder="YOU@BRAND.COM" />
+        </div>
+        <div class="form-row">
+          <label class="form-label">BRIEF YOUR ORDER:</label>
+          <textarea class="form-input form-textarea" id="f-msg" placeholder="TELL US WHAT YOU NEED..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit" id="btn-submit-form">SUBMIT ORDER →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="receipt-tape tape-bottom"></div>
+    <div class="footer-inner">
+      <div class="receipt-divider">* * * * * * * * * * * * * * * * * * * * * *</div>
+      <div class="footer-logo"><img src="Group 9.png" alt="SHELF™ Logo" class="main-logo-img" /></div>
+      <div class="footer-tagline">A CREATIVE AGENCY — ALL RIGHTS RESERVED MMXXIV</div>
+      <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+      <canvas id="footer-barcode" width="240" height="60"></canvas>
+      <div class="footer-code">4920-SHELF-2024-AGENCY</div>
+      <div class="receipt-divider">- - - - - - - - - - - - - - - - - - - - - -</div>
+      <div class="footer-fine">NO ARTIFICIAL CREATIVITY. DOES NOT CONTAIN NUTS (UNLESS THE BRIEF IS NUTS). KEEP REFRIGERATED BETWEEN DEADLINES. SHELF LIFE: INDEFINITE.</div>
+    </div>
+  </footer>
+  <!-- CART TOAST -->
+  <div class="cart-toast" id="cart-toast">
+    <span id="toast-text">Added to cart!</span>
+  </div>
+
+  <!-- INTERCOM AUDIO CONSOLE -->
+  <div class="intercom-panel" id="intercom-panel">
+    <div class="intercom-body">
+      <div class="intercom-grill">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="intercom-info">
+        <div class="intercom-title">SHELF™ INTERCOM</div>
+        <button class="btn-intercom" id="btn-toggle-audio">PLAY STORE AUDIO</button>
+      </div>
+      <div class="intercom-indicator" id="intercom-light"></div>
+    </div>
+  </div>
+
+  <!-- PRODUCT INSPECTION MODAL -->
+  <div class="product-modal" id="product-modal" style="display: none;">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="btn-close-modal" id="btn-close-modal">✕ CLOSE SHEET</button>
+      <div class="modal-grid">
+        <div class="modal-col-left">
+          <div class="modal-canvas-wrap">
+            <canvas id="modal-canvas"></canvas>
+            <div class="modal-drag-hint">DRAG TO SPIN 3D PACKAGING</div>
+          </div>
+          <div class="modal-photo-wrap">
+            <div class="photo-title">REAL-WORLD PACKAGING MOCKUP</div>
+            <img id="modal-photo" src="" alt="Physical package prototype" />
+          </div>
+        </div>
+        <div class="modal-col-right">
+          <div class="nutrition-table modal-nutrition">
+            <div class="nutrition-title">PRODUCT FACTS</div>
+            <div class="nutrition-subtitle">Per service serving size: 1 Campaign</div>
+            <div class="nutrition-divider thick"></div>
+            <div class="nutrition-row big">
+              <span id="modal-service-name">SERVICE NAME</span>
+            </div>
+            <div class="nutrition-divider"></div>
+            <div class="nutrition-row">
+              <span>EST. DELIVERY</span><span id="modal-delivery" style="font-weight:bold;">14 DAYS</span>
+            </div>
+            <div class="nutrition-row">
+              <span>AVAILABILITY</span><span id="modal-status" class="status-tag">IN STOCK</span>
+            </div>
+            <div class="nutrition-divider"></div>
+            <div class="nutrition-row">
+              <span>DELIVERABLES / METRICS</span><span>% DAILY VALUE*</span>
+            </div>
+            <div id="modal-benefits-list">
+              <!-- Filled dynamically by JS -->
+            </div>
+            <div class="nutrition-divider thick"></div>
+            <div class="nutrition-footnote">* Estimated daily value metrics are simulated measurements of agency design speed and delivery precision. Keep out of reach of competitors.</div>
+          </div>
+
+          <div class="modal-action-box">
+            <div class="modal-price-tag">
+              <span class="price-val" id="modal-price">$0.00</span>
+              <span class="price-label">EST. PRICE</span>
+            </div>
+            <button class="btn-modal-add" id="modal-btn-add">ADD TO BASKET →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CRT SCREEN OVERLAY & SCANLINES -->
+  <div class="crt-overlay"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
